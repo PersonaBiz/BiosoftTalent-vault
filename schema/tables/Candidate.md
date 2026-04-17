@@ -1,0 +1,44 @@
+---
+type: table
+tags: [table]
+---
+
+- Core candidate profile with personal details, location, and visibility settings.
+- Fields:
+  - `Id` — `int`
+  - `UserId` — `int`, nullable
+  - `SourceCompanyId` — `int`, nullable
+  - `PrefixId` — `int`, nullable
+  - `FirstNameTh` — `nvarchar`
+  - `LastNameTh` — `nvarchar`
+  - `FirstNameEn` — `nvarchar`
+  - `LastNameEn` — `nvarchar`
+  - `GenderId` — `int`, nullable
+  - `BirthDate` — `date`, nullable
+  - `Age` — `int`, nullable — computed
+  - `ProfilePhotoUrl` — `nvarchar`, nullable
+  - `AboutMe` — `nvarchar`, nullable
+  - `CitizenId` — `nvarchar`, nullable
+  - `Phone` — `nvarchar`, nullable
+  - `ContactEmail` — `nvarchar`, nullable
+  - `ProvinceId` — `int`, nullable
+  - `Address` — `nvarchar`, nullable
+  - `ExpectedSalaryMin` — `decimal`, nullable
+  - `QualificationId` — `int`, nullable
+  - `IsFeatured` — `bit`, nullable
+  - `CreatedAt` — `datetime`, nullable
+  - `UpdatedAt` — `datetime`, nullable
+  - `UpdatedBy` — `int`, nullable
+  - `DeletedAt` — `datetime`, nullable
+  - `DistrictId` — `int`, nullable
+  - `SubDistrictId` — `int`, nullable
+  - `NationalityId` — `int`, nullable
+  - `RaceId` — `int`, nullable
+  - `ReligionId` — `int`, nullable
+  - `JobCategoryId` — `int`, nullable
+  - `TotalExperienceYears` — `int`, nullable
+  - `CurrentSalary` — `decimal`, nullable
+  - `IsVisible` — `bit`
+  - `ProfileVisibility` — `nvarchar`
+  - `LineUserId` — `nvarchar`, nullable
+- Used by: [[AuthService]], [[BulkImportService]], [[CandidateDashboardService]], [[CandidateDiscoveryService]], [[CandidateDocumentService]], [[CandidateService]], [[EmployerBlacklistService]], [[EmployerDashboardService]], [[FileCleanupService]], [[FriendshipService]], [[GuestApplyService]], [[JobApplicationService]], [[JobLikeService]], [[JobRecommendationService]], [[LineLinkService]], [[NotificationService]], [[OfferService]], [[SavedJobService]], [[TalentPoolService]], [[AssessmentService]]

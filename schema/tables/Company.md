@@ -1,0 +1,50 @@
+---
+type: table
+tags: [table]
+---
+
+- Employer company with branding, location, plan, and feature flags.
+- Fields:
+  - `Id` — `int`
+  - `NameTh` — `nvarchar`
+  - `NameEn` — `nvarchar`
+  - `JobGroupId` — `int`
+  - `LogoUrl` — `nvarchar`, nullable
+  - `CoverImage` — `nvarchar`, nullable
+  - `Description` — `nvarchar`, nullable
+  - `IsVerified` — `bit`, nullable
+  - `RegistrationNumber` — `nvarchar`, nullable
+  - `Address` — `nvarchar`, nullable
+  - `ProvinceId` — `int`
+  - `DistrictId` — `int`, nullable
+  - `SubDistrictId` — `int`, nullable
+  - `Latitude` — `decimal`, nullable
+  - `Longitude` — `decimal`, nullable
+  - `Website` — `nvarchar`, nullable
+  - `Phone` — `nvarchar`, nullable
+  - `Email` — `nvarchar`, nullable
+  - `VideoUrl` — `nvarchar`, nullable
+  - `Slug` — `nvarchar`, nullable
+  - `LandingPageEnabled` — `bit`
+  - `LandingPageTemplateId` — `int`, nullable
+  - `LandingPageConfig` — `nvarchar`, nullable
+  - `CreatedAt` — `datetime`, nullable
+  - `CreatedBy` — `int`, nullable
+  - `UpdatedAt` — `datetime`, nullable
+  - `UpdatedBy` — `int`, nullable
+  - `DeletedAt` — `datetime`, nullable
+  - `PlanType` — `nvarchar`
+  - `MonthlyProfileViewQuota` — `int`
+  - `AiEnabled` — `bit`
+  - `MlEnabled` — `bit`
+  - `UseLlm` — `bit`
+  - `CampaignEnabled` — `bit`
+  - `LineEnabled` — `bit`
+  - `LineChannelAccessToken` — `nvarchar`, nullable
+  - `LineChannelSecret` — `nvarchar`, nullable
+  - `AiAgentConfig` — `nvarchar`, nullable
+  - `AiMonthlyLimit` — `int`
+  - `AiGenerationUsed` — `int`
+  - `AiGenerationResetAt` — `datetime`
+  - `RequiredDocuments` — `nvarchar`
+- Used by: [[AssessmentService]], [[CandidateDashboardService]], [[CompanyService]], [[EmployerDashboardService]], [[FileCleanupService]], [[GuestApplyService]], [[JobApplicationService]], [[JobService]], [[LandingPageAiService]], [[NotificationService]], [[OfferService]], [[SavedJobService]]

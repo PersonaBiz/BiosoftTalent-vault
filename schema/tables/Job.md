@@ -1,0 +1,39 @@
+---
+type: table
+tags: [table]
+---
+
+- Job postings created by companies.
+- Fields:
+  - `Id` — `int`
+  - `CompanyId` — `int`
+  - `TitleTh` — `nvarchar`
+  - `TitleEn` — `nvarchar`
+  - `JobCategoryId` — `int`
+  - `JobTypeId` — `int`
+  - `QualificationId` — `int`, nullable
+  - `MajorId` — `int`, nullable
+  - `WorkModeId` — `int`
+  - `ProvinceId` — `int`, nullable
+  - `DistrictId` — `int`, nullable
+  - `SubDistrictId` — `int`, nullable
+  - `LocationDetail` — `nvarchar`, nullable
+  - `JobDetail` — `nvarchar`, nullable
+  - `SalaryMin` — `decimal`, nullable
+  - `SalaryMax` — `decimal`, nullable
+  - `IsNegotiable` — `bit`, nullable
+  - `IsSalaryHidden` — `bit`, nullable
+  - `ExperienceYears` — `int`, nullable
+  - `Vacancies` — `int`, nullable
+  - `ViewCount` — `int`, nullable
+  - `ShareCount` — `int`
+  - `TargetHireDays` — `int`, nullable
+  - `BudgetHeadcount` — `int`, nullable
+  - `GenderId` — `int`, nullable
+  - `JobStatusId` — `int`
+  - `CreatedAt` — `datetime`, nullable
+  - `CreatedBy` — `int`, nullable
+  - `UpdatedAt` — `datetime`, nullable
+  - `UpdatedBy` — `int`, nullable
+  - `DeletedAt` — `datetime`, nullable
+- Used by: [[CampaignService]], [[CandidateDashboardService]], [[CompanyService]], [[EmployerDashboardService]], [[GuestApplyService]], [[JobApplicationService]], [[JobLikeService]], [[JobRecommendationService]], [[JobService]], [[JobShareService]], [[NotificationService]], [[OfferService]], [[SavedJobService]], [[TalentPoolService]]
